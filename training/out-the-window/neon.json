@@ -1,0 +1,28 @@
+{
+ "song": "out-the-window",
+ "start": 14.0,
+ "end": 107.0,
+ "fps": 30,
+ "height": 720,
+ "pad": 0.08,
+ "segments": [
+  {
+   "from": 14.0,
+   "to": 107.0,
+   "video": "style_refs/scratched/IMG_6453.mp4",
+   "crop": [
+    80,
+    220,
+    1000,
+    1700
+   ],
+   "time": {
+    "a": 0,
+    "b": 1.0
+   },
+   "track": "game/songs/out-the-window/reference.json",
+   "track_offset": 0,
+   "hflip": false
+  }
+ ]
+}

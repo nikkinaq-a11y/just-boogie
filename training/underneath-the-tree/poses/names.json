@@ -1,0 +1,85 @@
+{
+ "_about": "Move names -> screenshot numbers (raw video frames, time order). sequence = the user's exact order (repeats have no screenshots); the ending is a free mix of Brrrr / Snow Shimmy / Give the Presents.",
+ "Intro Bops": [
+  1
+ ],
+ "Pump Skips": [
+  2
+ ],
+ "Snow Shimmy": [
+  3
+ ],
+ "See My Breath": [
+  4,
+  13
+ ],
+ "No Nos": [
+  5
+ ],
+ "Give the Presents": [
+  6
+ ],
+ "Brrrr": [
+  7
+ ],
+ "Step Pumps": [
+  8
+ ],
+ "Shake Downs": [
+  9,
+  10
+ ],
+ "Boop": [
+  11
+ ],
+ "Square Steps": [
+  12
+ ],
+ "Step Slides": [
+  14
+ ],
+ "Swingin'": [
+  15
+ ],
+ "Double Point": [
+  16
+ ],
+ "Punch Skips": [
+  17
+ ],
+ "sequence": [
+  "Intro Bops",
+  "Pump Skips",
+  "Snow Shimmy",
+  "See My Breath",
+  "No Nos",
+  "Give the Presents",
+  "No Nos",
+  "Brrrr",
+  "Step Pumps",
+  "Shake Downs",
+  "Boop",
+  "Step Pumps",
+  "Square Steps",
+  "Step Pumps",
+  "See My Breath",
+  "Double Point",
+  "Brrrr",
+  "Swingin'",
+  "Snow Shimmy",
+  "Step Slides",
+  "Double Point",
+  "Snow Shimmy",
+  "Punch Skips",
+  "Snow Shimmy",
+  "Square Steps",
+  "Brrrr",
+  {
+   "any": [
+    "Brrrr",
+    "Snow Shimmy",
+    "Give the Presents"
+   ]
+  }
+ ]
+}

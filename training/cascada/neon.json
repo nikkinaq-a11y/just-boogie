@@ -1,0 +1,28 @@
+{
+ "song": "cascada",
+ "start": 1.64,
+ "end": 116.35,
+ "fps": 30,
+ "height": 720,
+ "pad": 0.08,
+ "segments": [
+  {
+   "from": 1.64,
+   "to": 116.35,
+   "video": "style_refs/cascada/Screen Recording 2026-11-30 at 7.08.33 AM.mov",
+   "crop": [
+    1180,
+    120,
+    760,
+    1046
+   ],
+   "time": {
+    "a": 17.59684,
+    "b": 1.166884
+   },
+   "track": "training/cascada/track_applause_right.json",
+   "track_offset": 0,
+   "hflip": false
+  }
+ ]
+}

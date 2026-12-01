@@ -1,0 +1,166 @@
+{
+ "start": 1.64,
+ "end": 116.28,
+ "moves": [
+  {
+   "name": "Toe Raise",
+   "start": 1.64,
+   "end": 3.85
+  },
+  {
+   "name": "Reach",
+   "start": 3.85,
+   "end": 6.79
+  },
+  {
+   "name": "Toe Raise",
+   "start": 6.79,
+   "end": 10.46
+  },
+  {
+   "name": "Sway",
+   "start": 10.46,
+   "end": 11.93
+  },
+  {
+   "name": "Reach",
+   "start": 11.93,
+   "end": 12.67
+  },
+  {
+   "name": "Hi to the Crowd",
+   "start": 12.67,
+   "end": 14.88
+  },
+  {
+   "name": "Windmill",
+   "start": 14.88,
+   "end": 23.7
+  },
+  {
+   "name": "Hi to the Crowd",
+   "start": 23.7,
+   "end": 27.38
+  },
+  {
+   "name": "Shoulder Taps",
+   "start": 27.38,
+   "end": 31.05
+  },
+  {
+   "name": "X Swoop",
+   "start": 31.05,
+   "end": 36.94
+  },
+  {
+   "name": "Flying Limbs",
+   "start": 36.94,
+   "end": 38.41
+  },
+  {
+   "name": "Upupdowndowns",
+   "start": 38.41,
+   "end": 40.61
+  },
+  {
+   "name": "Rock Guitar",
+   "start": 40.61,
+   "end": 42.82
+  },
+  {
+   "name": "Upupdowndowns",
+   "start": 42.82,
+   "end": 47.23
+  },
+  {
+   "name": "Rock Guitar",
+   "start": 47.23,
+   "end": 48.7
+  },
+  {
+   "name": "Cross Punches",
+   "start": 48.7,
+   "end": 50.17
+  },
+  {
+   "name": "Rock Guitar",
+   "start": 50.17,
+   "end": 60.47
+  },
+  {
+   "name": "Toe Raise",
+   "start": 60.47,
+   "end": 63.41
+  },
+  {
+   "name": "Sway",
+   "start": 63.41,
+   "end": 65.61
+  },
+  {
+   "name": "Toe Raise",
+   "start": 65.61,
+   "end": 69.29
+  },
+  {
+   "name": "Hi to the Crowd",
+   "start": 69.29,
+   "end": 72.97
+  },
+  {
+   "name": "Windmill",
+   "start": 72.97,
+   "end": 75.91
+  },
+  {
+   "name": "Hi to the Crowd",
+   "start": 75.91,
+   "end": 86.2
+  },
+  {
+   "name": "Shoulder Taps",
+   "start": 86.2,
+   "end": 89.88
+  },
+  {
+   "name": "X Swoop",
+   "start": 89.88,
+   "end": 95.03
+  },
+  {
+   "name": "Hi to the Crowd",
+   "start": 95.03,
+   "end": 97.97
+  },
+  {
+   "name": "Rock Guitar",
+   "start": 97.97,
+   "end": 100.91
+  },
+  {
+   "name": "Upupdowndowns",
+   "start": 100.91,
+   "end": 103.85
+  },
+  {
+   "name": "Rock Guitar",
+   "start": 103.85,
+   "end": 106.06
+  },
+  {
+   "name": "Cross Punches",
+   "start": 106.06,
+   "end": 111.21
+  },
+  {
+   "name": "Rock Guitar",
+   "start": 111.21,
+   "end": 112.68
+  },
+  {
+   "name": "Dance Like Nobody's Watching",
+   "start": 112.68,
+   "end": 116.28
+  }
+ ]
+}

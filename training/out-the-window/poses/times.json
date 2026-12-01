@@ -1,0 +1,83 @@
+{
+ "pose_01.png": {
+  "t": 15.47,
+  "iou": null,
+  "mirror": false,
+  "manual": true
+ },
+ "pose_02.png": {
+  "t": 101.53,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_03.png": {
+  "t": 85.93,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_04.png": {
+  "t": 81.0,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_05.png": {
+  "t": 78.8,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_06.png": {
+  "t": 70.07,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_07.png": {
+  "t": 69.4,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_08.png": {
+  "t": 63.8,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_09.png": {
+  "t": 59.87,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_10.png": {
+  "t": 53.73,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_11.png": {
+  "t": 48.13,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_12.png": {
+  "t": 43.13,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_13.png": {
+  "t": 40.0,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_14.png": {
+  "t": 37.53,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_15.png": {
+  "t": 33.53,
+  "iou": null,
+  "mirror": false
+ },
+ "pose_16.png": {
+  "t": 20.27,
+  "iou": null,
+  "mirror": false
+ }
+}

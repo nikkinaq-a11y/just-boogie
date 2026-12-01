@@ -1,0 +1,45 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Person segmentation for tools/make_neon.mjs (MediaPipe multiclass selfie segmenter).
+     For each image returns a PNG whose channels are soft masks (0-255):
+       R = person (1 - background)   G = skin (body + face)   B = face skin   A = 255 -->
+<script type="module">
+  import { FilesetResolver, ImageSegmenter } from "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs";
+  let seg;
+  window.init = async () => {
+    const files = await FilesetResolver.forVisionTasks("https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm");
+    seg = await ImageSegmenter.createFromOptions(files, {
+      baseOptions: {
+        modelAssetPath: "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/selfie_multiclass_256x256.tflite",
+        delegate: "GPU",
+      },
+      runningMode: "IMAGE", outputConfidenceMasks: true, outputCategoryMask: false,
+    });
+    return "multiclass ready";
+  };
+  const loadImg = src => new Promise((ok, bad) => { const im = new Image(); im.onload = () => ok(im); im.onerror = bad; im.src = src; });
+  const canvas = document.createElement("canvas");
+  // classes: 0 background, 1 hair, 2 body-skin, 3 face-skin, 4 clothes, 5 others (accessories)
+  window.run = async paths => {
+    const out = [];
+    for (const p of paths) {
+      const im = await loadImg("/img/" + encodeURIComponent(p));
+      const res = seg.segment(im);
+      const m = res.confidenceMasks.map(c => c.getAsFloat32Array());
+      const W = im.width, H = im.height;
+      canvas.width = W; canvas.height = H;
+      const ctx = canvas.getContext("2d");
+      const img = ctx.createImageData(W, H);
+      for (let i = 0, j = 0; i < W * H; i++, j += 4) {
+        img.data[j] = (1 - m[0][i]) * 255;
+        img.data[j + 1] = (m[2][i] + m[3][i]) * 255;
+        img.data[j + 2] = m[3][i] * 255;
+        img.data[j + 3] = 255;
+      }
+      res.close();
+      ctx.putImageData(img, 0, 0);
+      out.push({ path: p, png: canvas.toDataURL("image/png") });
+    }
+    return out;
+  };
+</script>

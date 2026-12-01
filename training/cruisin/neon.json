@@ -1,0 +1,46 @@
+{
+ "song": "cruisin",
+ "start": 52.51,
+ "end": 72.7,
+ "fps": 30,
+ "height": 720,
+ "pad": 0.08,
+ "segments": [
+  {
+   "from": 52.51,
+   "to": 69.4,
+   "video": "style_refs/cruisin/Screen Recording 2026-11-29 at 5.27.53 PM.mov",
+   "crop": [
+    480,
+    60,
+    1120,
+    1106
+   ],
+   "time": {
+    "table": "training/cruisin/warp_map.json"
+   },
+   "track": "training/cruisin/track_slow.json",
+   "track_offset": 0,
+   "hflip": true
+  },
+  {
+   "from": 69.4,
+   "to": 72.7,
+   "video": "style_refs/cruisin/Screen Recording 2026-11-29 at 5.29.54 PM.mov",
+   "crop": [
+    1040,
+    0,
+    1040,
+    1166
+   ],
+   "time": {
+    "a": -31.94,
+    "b": 1.0
+   },
+   "track": "training/cruisin/track_full_right.json",
+   "track_offset": 0,
+   "hflip": false,
+   "place": "anchor"
+  }
+ ]
+}

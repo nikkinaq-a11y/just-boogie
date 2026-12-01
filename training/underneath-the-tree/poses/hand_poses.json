@@ -1,0 +1,4 @@
+{
+ "_about": "Hand-posed figures that replace the skeleton-derived ones (tools/make_pose_moves.py). Same angle format as pictos.json.",
+ "Pose 10": { "lean": 0, "uaL": -65, "faL": -165, "uaR": 75, "faR": 95, "thL": -65, "shL": 15, "thR": 65, "shR": -15 }
+}

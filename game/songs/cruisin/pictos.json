@@ -1,0 +1,209 @@
+{
+ "_about": [
+  "Made by tools/make_pose_moves.py from the key-pose screenshots (training/cruisin/poses).",
+  "Same format as songs/rasputin/pictos.json: angles in degrees, 0 = down, 90 = screen-right, 180 = up;",
+  "L / R = limb on the screen's left / right.",
+  "mirror: false = each move always shows its own figure as posed (repeats look the same)."
+ ],
+ "mirror": false,
+ "moves": {
+  "High/Low Clap": [
+   {
+    "pose": {
+     "lean": 7,
+     "uaL": -16,
+     "faL": -29,
+     "uaR": 11,
+     "faR": 26,
+     "thL": 5,
+     "shL": -7,
+     "thR": -1,
+     "shR": -1
+    },
+    "shot": 1
+   },
+   {
+    "pose": {
+     "lean": 0,
+     "uaL": -158,
+     "faL": 175,
+     "uaR": 167,
+     "faR": -175,
+     "thL": -9,
+     "shL": -14,
+     "thR": 4,
+     "shR": 4
+    },
+    "shot": 2
+   }
+  ],
+  "Shuffle Snaps": [
+   {
+    "pose": {
+     "lean": 22,
+     "uaL": -32,
+     "faL": 128,
+     "uaR": -6,
+     "faR": 122,
+     "thL": 74,
+     "shL": -37,
+     "thR": 11,
+     "shR": -20
+    },
+    "shot": 3
+   },
+   {
+    "pose": {
+     "lean": -11,
+     "uaL": -4,
+     "faL": -18,
+     "uaR": 24,
+     "faR": 39,
+     "thL": -4,
+     "shL": 35,
+     "thR": -8,
+     "shR": -9
+    },
+    "shot": 4
+   }
+  ],
+  "Hip Flicks": [
+   {
+    "pose": {
+     "lean": 5,
+     "uaL": -7,
+     "faL": -27,
+     "uaR": 16,
+     "faR": 30,
+     "thL": -15,
+     "shL": 8,
+     "thR": 10,
+     "shR": 13
+    },
+    "shot": 5
+   }
+  ],
+  "Cross and Snaps": [
+   {
+    "pose": {
+     "lean": -10,
+     "uaL": -149,
+     "faL": 139,
+     "uaR": 121,
+     "faR": -157,
+     "thL": -15,
+     "shL": -28,
+     "thR": 13,
+     "shR": 0
+    },
+    "shot": 6
+   },
+   {
+    "pose": {
+     "lean": -27,
+     "uaL": -20,
+     "faL": -59,
+     "uaR": 127,
+     "faR": 141,
+     "thL": -17,
+     "shL": -19,
+     "thR": 3,
+     "shR": -1
+    },
+    "shot": 7
+   }
+  ],
+  "X Thrusts": [
+   {
+    "pose": {
+     "lean": 21,
+     "uaL": -108,
+     "faL": -172,
+     "uaR": 7,
+     "faR": 77,
+     "thL": 8,
+     "shL": 9,
+     "thR": 2,
+     "shR": 1
+    },
+    "shot": 8
+   },
+   {
+    "pose": {
+     "lean": 2,
+     "uaL": -69,
+     "faL": 173,
+     "uaR": -83,
+     "faR": -165,
+     "thL": -1,
+     "shL": 9,
+     "thR": -4,
+     "shR": 7
+    },
+    "shot": 9
+   },
+   {
+    "pose": {
+     "lean": 17,
+     "uaL": 15,
+     "faL": 2,
+     "uaR": 43,
+     "faR": 37,
+     "thL": -10,
+     "shL": 29,
+     "thR": -10,
+     "shR": 29
+    },
+    "shot": 10
+   }
+  ],
+  "Jolly Knees": [
+   {
+    "pose": {
+     "lean": -1,
+     "uaL": -7,
+     "faL": -19,
+     "uaR": 19,
+     "faR": 37,
+     "thL": -30,
+     "shL": 21,
+     "thR": 9,
+     "shR": -17
+    },
+    "shot": 11
+   }
+  ],
+  "Flick and Turns": [
+   {
+    "pose": {
+     "lean": -4,
+     "uaL": -17,
+     "faL": 56,
+     "uaR": 6,
+     "faR": 106,
+     "thL": -2,
+     "shL": -17,
+     "thR": 8,
+     "shR": -27
+    },
+    "shot": 12
+   }
+  ],
+  "Rock Out": [
+   {
+    "pose": {
+     "lean": -39,
+     "uaL": 40,
+     "faL": -54,
+     "uaR": 0,
+     "faR": -75,
+     "thL": 11,
+     "shL": 37,
+     "thR": -41,
+     "shR": -5
+    },
+    "shot": 13
+   }
+  ]
+ }
+}

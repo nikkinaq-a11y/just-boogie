@@ -1,0 +1,131 @@
+{
+ "start": 14.74,
+ "end": 106.5,
+ "moves": [
+  {
+   "name": "Ukulele",
+   "start": 14.74,
+   "end": 19.74
+  },
+  {
+   "name": "Fiddle",
+   "start": 19.74,
+   "end": 22.24
+  },
+  {
+   "name": "Ukulele",
+   "start": 22.24,
+   "end": 27.25
+  },
+  {
+   "name": "Fiddle",
+   "start": 27.25,
+   "end": 32.25
+  },
+  {
+   "name": "Go Wild",
+   "start": 32.25,
+   "end": 37.25
+  },
+  {
+   "name": "Punch Skips",
+   "start": 37.25,
+   "end": 39.75
+  },
+  {
+   "name": "Step Ups",
+   "start": 39.75,
+   "end": 42.25
+  },
+  {
+   "name": "Boogies",
+   "start": 42.25,
+   "end": 43.5
+  },
+  {
+   "name": "Circle Jacks",
+   "start": 43.5,
+   "end": 53.51
+  },
+  {
+   "name": "Raise Jacks",
+   "start": 53.51,
+   "end": 54.76
+  },
+  {
+   "name": "Excited Ukulele",
+   "start": 54.76,
+   "end": 57.26
+  },
+  {
+   "name": "Baby Hops",
+   "start": 57.26,
+   "end": 62.89
+  },
+  {
+   "name": "Reach Hops",
+   "start": 62.89,
+   "end": 67.89
+  },
+  {
+   "name": "Boogies",
+   "start": 67.89,
+   "end": 68.51
+  },
+  {
+   "name": "Circle Pumps",
+   "start": 68.51,
+   "end": 69.76
+  },
+  {
+   "name": "Jive",
+   "start": 69.76,
+   "end": 72.26
+  },
+  {
+   "name": "Circle Pumps",
+   "start": 72.26,
+   "end": 74.77
+  },
+  {
+   "name": "Jive",
+   "start": 74.77,
+   "end": 76.02
+  },
+  {
+   "name": "Oogie Woogie",
+   "start": 76.02,
+   "end": 84.77
+  },
+  {
+   "name": "Movin' and Groovin'",
+   "start": 84.77,
+   "end": 87.9
+  },
+  {
+   "name": "Oogie Woogie",
+   "start": 87.9,
+   "end": 92.27
+  },
+  {
+   "name": "Excited Ukulele",
+   "start": 92.27,
+   "end": 94.77
+  },
+  {
+   "name": "Baby Hops",
+   "start": 94.77,
+   "end": 96.65
+  },
+  {
+   "name": "Freeze!",
+   "start": 96.65,
+   "end": 99.78
+  },
+  {
+   "name": "Really Go Crazy!",
+   "start": 99.78,
+   "end": 106.5
+  }
+ ]
+}

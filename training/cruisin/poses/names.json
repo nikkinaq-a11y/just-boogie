@@ -1,0 +1,11 @@
+{
+ "_about": "Move names (in order) -> screenshot numbers they cover. Used by tools/make_pose_moves.py.",
+ "High/Low Clap": [1, 2],
+ "Shuffle Snaps": [3, 4],
+ "Hip Flicks": [5],
+ "Cross and Snaps": [6, 7],
+ "X Thrusts": [8, 9, 10],
+ "Jolly Knees": [11],
+ "Flick and Turns": [12],
+ "Rock Out": [13]
+}

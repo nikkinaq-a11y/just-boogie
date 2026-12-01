@@ -1,0 +1,84 @@
+{
+ "_about": "Move names -> screenshot numbers. The screenshots came in reverse time order (except 1). Excited Ukulele = Ukulele repeats after Raise Jacks; Freeze! = the still stretch 96.6-99.6 s. sequence = the user's exact move order, fitted to the song in order.",
+ "Ukulele": [
+  1
+ ],
+ "Fiddle": [
+  16
+ ],
+ "Go Wild": [
+  15
+ ],
+ "Punch Skips": [
+  14
+ ],
+ "Step Ups": [
+  13
+ ],
+ "Boogies": [
+  12
+ ],
+ "Circle Jacks": [
+  11
+ ],
+ "Raise Jacks": [
+  10
+ ],
+ "Baby Hops": [
+  9
+ ],
+ "Reach Hops": [
+  8
+ ],
+ "Circle Pumps": [
+  7
+ ],
+ "Jive": [
+  6
+ ],
+ "Oogie Woogie": [
+  5,
+  4
+ ],
+ "Movin' and Groovin'": [
+  3
+ ],
+ "Really Go Crazy!": [
+  2
+ ],
+ "Excited Ukulele": {
+  "same_as": "Ukulele",
+  "after": 54.0
+ },
+ "Freeze!": {
+  "from": 96.6,
+  "to": 99.6
+ },
+ "sequence": [
+  "Ukulele",
+  "Fiddle",
+  "Ukulele",
+  "Fiddle",
+  "Go Wild",
+  "Punch Skips",
+  "Step Ups",
+  "Boogies",
+  "Circle Jacks",
+  "Raise Jacks",
+  "Excited Ukulele",
+  "Baby Hops",
+  "Reach Hops",
+  "Boogies",
+  "Circle Pumps",
+  "Jive",
+  "Circle Pumps",
+  "Jive",
+  "Oogie Woogie",
+  "Movin' and Groovin'",
+  "Oogie Woogie",
+  "Excited Ukulele",
+  "Baby Hops",
+  "Freeze!",
+  "Really Go Crazy!"
+ ]
+}

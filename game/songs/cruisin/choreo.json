@@ -1,0 +1,46 @@
+{
+ "start": 52.51,
+ "end": 72.6,
+ "moves": [
+  {
+   "name": "High/Low Clap",
+   "start": 52.51,
+   "end": 55.44
+  },
+  {
+   "name": "Shuffle Snaps",
+   "start": 55.44,
+   "end": 58.37
+  },
+  {
+   "name": "Hip Flicks",
+   "start": 58.37,
+   "end": 60.57
+  },
+  {
+   "name": "Cross and Snaps",
+   "start": 60.57,
+   "end": 64.24
+  },
+  {
+   "name": "X Thrusts",
+   "start": 64.24,
+   "end": 66.43
+  },
+  {
+   "name": "Jolly Knees",
+   "start": 66.43,
+   "end": 67.9
+  },
+  {
+   "name": "Flick and Turns",
+   "start": 67.9,
+   "end": 69.36
+  },
+  {
+   "name": "Rock Out",
+   "start": 69.36,
+   "end": 72.6
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Just Boogie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261201a">
+</head>
+<body data-screen="title">
+  <!-- Menu backdrop: violet space with drifting bokeh and light swooshes -->
+  <div class="space" aria-hidden="true">
+    <canvas id="bokeh"></canvas>
+    <svg class="swoosh" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+      <path d="M-100 760 C 300 560, 700 980, 1700 520" />
+      <path d="M-100 820 C 400 640, 900 1000, 1700 640" />
+      <path d="M-100 140 C 500 40, 1000 300, 1700 60" />
+    </svg>
+    <div class="flare"></div>
+  </div>
+
+  <!-- Dance backdrop: the song's stage art, falling snow, and a vignette for the HUD -->
+  <div class="stage" id="stage" aria-hidden="true">
+    <div class="stage-img" id="stage-img"></div>
+    <canvas id="snow"></canvas>
+    <div class="stage-shade"></div>
+  </div>
+
+  <!-- ===== Title ===== -->
+  <section class="screen" id="screen-title">
+    <h1 class="logo"><img src="logo.png" alt="Just Boogie"></h1>
+    <p class="tagline">Your body is the controller</p>
+    <button class="pill-btn" id="title-btn">Press Enter to start</button>
+    <i class="brackets corner-hint" aria-hidden="true"></i>
+  </section>
+
+  <!-- ===== Song select ===== -->
+  <section class="screen" id="screen-select">
+    <div class="select-left">
+      <div class="best" id="sel-best"></div>
+      <div class="portal" id="portal">
+        <div class="portal-rings"></div>
+        <div class="portal-window">
+          <div class="portal-stage" id="portal-stage"></div>
+          <canvas id="portal-coach"></canvas>
+          <div class="portal-lock" id="portal-lock">Coming soon</div>
+        </div>
+      </div>
+      <div class="sel-diff" id="sel-diff"></div>
+      <button class="pill-btn small" id="dance-btn">Dance</button>
+    </div>
+    <ul class="song-list" id="song-list" aria-label="Songs"></ul>
+    <div class="section-tag" id="section-tag">Main Stage</div>
+    <!-- Scratched Record: my own freestyle choreographies -->
+    <button class="record-btn" id="record-btn" aria-pressed="false">
+      <span class="record-wrap">
+        <svg class="record" viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <radialGradient id="vinyl" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#2b2b33"/><stop offset="0.6" stop-color="#121218"/><stop offset="1" stop-color="#050507"/>
+            </radialGradient>
+            <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.22"/>
+              <stop offset="0.55" stop-color="#fff" stop-opacity="0.22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <circle cx="50" cy="50" r="48" fill="url(#vinyl)" stroke="#000" stroke-width="1"/>
+          <g fill="none" stroke="#3a3a46" stroke-width="0.6">
+            <circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="36.5"/>
+            <circle cx="50" cy="50" r="33"/><circle cx="50" cy="50" r="29.5"/><circle cx="50" cy="50" r="26"/><circle cx="50" cy="50" r="22.5"/>
+          </g>
+          <path d="M50 2 A48 48 0 0 1 98 50 L50 50 Z" fill="url(#sheen)"/>
+          <!-- scratches -->
+          <g fill="none" stroke="#d9d4ff" stroke-linecap="round" opacity="0.75">
+            <path d="M18 30 l9 4 l3 -2 l8 5" stroke-width="1.1"/>
+            <path d="M63 74 l7 -3 l2 2 l9 -6" stroke-width="0.9"/>
+            <path d="M72 22 l-6 7" stroke-width="0.8"/>
+            <path d="M24 70 l5 -1" stroke-width="0.7"/>
+          </g>
+          <circle cx="50" cy="50" r="16" fill="#ff4fa3"/>
+          <circle cx="50" cy="50" r="16" fill="none" stroke="#ffd84a" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <path d="M40 47 h20 M42 53 h16" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+          <circle cx="50" cy="50" r="2.4" fill="#050507"/>
+        </svg>
+        <span class="record cd"></span>
+      </span>
+      <span class="record-text"><b id="record-title">Scratched Record</b><small id="record-sub">My own choreography</small></span>
+    </button>
+    <div class="hints"><span><kbd>↑</kbd><kbd>↓</kbd> choose</span><span><kbd>Enter</kbd> dance</span><span><kbd>S</kbd> Scratched Record</span><span><kbd>Esc</kbd> back</span></div>
+    <p class="status" id="select-status"></p>
+  </section>
+
+  <!-- ===== Gameplay ===== -->
+  <section class="screen" id="screen-game">
+    <canvas id="coach-canvas"></canvas>
+
+    <div class="hud-player">
+      <div class="gauge">
+        <span class="gauge-tag">P1</span>
+        <div class="meter-track">
+          <div class="meter-fill" id="meter-fill"></div>
+          <div class="meter-stars" id="meter-stars"></div>
+        </div>
+      </div>
+      <div class="score-num" id="score">0</div>
+      <div class="song-tag"><b id="game-title"></b> · <span id="game-artist"></span></div>
+    </div>
+
+    <div class="rating" id="rating">
+      <div class="orb"></div>
+      <div class="ring" id="rating-ring"></div>
+      <div class="feedback" id="feedback"></div>
+    </div>
+    <div class="combo" id="combo"></div>
+
+    <div class="player">
+      <canvas id="cam-canvas" width="640" height="480"></canvas>
+      <i class="brackets" aria-hidden="true"></i>
+      <div class="cam-note" id="cam-note"></div>
+    </div>
+    <button class="pause-btn" id="pause-btn" aria-label="Pause">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+    </button>
+
+    <!-- bottom: current move (name + pictogram) on the left, the dance track to its right.
+         Little stick men dance their upcoming move and slide into the waiting slot just as it starts. -->
+    <div class="move-now">
+      <div class="move-name" id="move-name"></div>
+      <div class="picto-now"><canvas id="picto-now" width="400" height="400"></canvas><i class="brackets" aria-hidden="true"></i></div>
+    </div>
+    <div class="dance-track" aria-hidden="true"><canvas id="track-canvas"></canvas></div>
+
+    <div class="countdown" id="countdown"></div>
+    <div class="go-banner" id="go-banner"><span>Let's dance!</span></div>
+    <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+  </section>
+
+  <!-- ===== Results ===== -->
+  <section class="screen" id="screen-results">
+    <h2 class="screen-heading" id="results-heading">Results</h2>
+    <div class="results-card">
+      <div class="results-song" id="results-song"></div>
+      <div class="results-stars" id="results-stars"></div>
+      <div class="results-score" id="results-score">0</div>
+      <div class="results-best" id="results-best"></div>
+      <ul class="results-breakdown" id="results-breakdown"></ul>
+    </div>
+    <div class="results-actions">
+      <button class="pill-btn" id="again-btn">Dance again</button>
+      <button class="pill-btn ghost" id="songs-btn">Songs</button>
+    </div>
+  </section>
+
+  <!-- ===== Pause ===== -->
+  <div class="pause-screen" id="pause-screen" hidden>
+    <h2>Paused</h2>
+    <div class="pause-actions">
+      <button class="pill-btn" id="resume-btn">Resume</button>
+      <button class="pill-btn ghost" id="restart-btn">Restart</button>
+      <button class="pill-btn ghost" id="quit-btn">Songs</button>
+    </div>
+  </div>
+
+  <div class="debug" id="debug" hidden></div>
+
+  <!-- kept rendering (not display:none) so the pose tracker always gets fresh frames -->
+  <video id="cam" playsinline muted style="position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none"></video>
+  <audio id="song" preload="auto"></audio>
+  <audio id="preview" preload="auto"></audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-core@4.22.0/dist/tf-core.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-converter@4.22.0/dist/tf-converter.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl@4.22.0/dist/tf-backend-webgl.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/pose-detection@2.1.3/dist/pose-detection.min.js"></script>
+  <script src="songs.js?v=20261201a"></script>
+  <script src="scoring.js?v=20261201a"></script>
+  <script src="pictos.js?v=20261201a"></script>
+  <script src="sfx.js?v=20261201a"></script>
+  <script src="game.js?v=20261201a"></script>
+</body>
+</html>

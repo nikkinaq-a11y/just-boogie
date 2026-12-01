@@ -1,0 +1,64 @@
+{
+  "_about": [
+    "Pictogram poses per move, drawn as seen on screen (like the coach). Modelled on the moves' key poses.",
+    "Angles in degrees, 0 = pointing straight down, 90 = pointing screen-right, -90 = screen-left, 180 = up.",
+    "L / R = the limb on the screen's left / right. ua = upper arm, fa = forearm, th = thigh, sh = shin.",
+    "lean tilts the torso (positive = top leans screen-right).",
+    "Each move lists 1+ variants. The game also tries each variant mirrored and, every 2 beats,",
+    "shows whichever matches the reference dancer best, so sides and switches follow the dance.",
+    "fx: burst (at a joint), circle (around a joint), arc (side-to-side swing under the hips), shake (marks at a joint)."
+  ],
+  "moves": {
+    "Hand on Heart": [
+      { "pose": { "lean": 0, "uaL": -150, "faL": 180, "uaR": 15, "faR": -100, "thL": -4, "shL": 0, "thR": 4, "shR": 0 },
+        "fx": [{ "type": "burst", "at": "wristL" }] }
+    ],
+    "Wave High": [
+      { "pose": { "lean": -6, "uaL": -140, "faL": -140, "uaR": 40, "faR": 40, "thL": -18, "shL": 22, "thR": 8, "shR": 4 } }
+    ],
+    "Kick and Crouch": [
+      { "pose": { "lean": 10, "uaL": 30, "faL": 115, "uaR": -30, "faR": -115, "thL": -58, "shL": -58, "thR": 28, "shR": -12 } }
+    ],
+    "Arms Wide Squat": [
+      { "pose": { "lean": 0, "uaL": 18, "faL": 100, "uaR": -18, "faR": -100, "thL": -55, "shL": 6, "thR": 55, "shR": -6 } },
+      { "pose": { "lean": 10, "uaL": -98, "faL": -98, "uaR": 80, "faR": 80, "thL": -45, "shL": -45, "thR": 6, "shR": 0 } }
+    ],
+    "Low Arm Swing": [
+      { "pose": { "lean": 4, "uaL": -25, "faL": 140, "uaR": 10, "faR": 5, "thL": -6, "shL": 0, "thR": 6, "shR": 0 },
+        "fx": [{ "type": "circle", "at": "elbowL" }] }
+    ],
+    "Hands Up": [
+      { "pose": { "lean": 0, "uaL": -110, "faL": 175, "uaR": 110, "faR": -175, "thL": -4, "shL": 0, "thR": 4, "shR": 0 } },
+      { "pose": { "lean": 0, "uaL": -35, "faL": 50, "uaR": 35, "faR": -50, "thL": -6, "shL": 0, "thR": 6, "shR": 0 } }
+    ],
+    "Punch Lean": [
+      { "pose": { "lean": -4, "uaL": -95, "faL": -95, "uaR": 130, "faR": -80, "thL": -8, "shL": 0, "thR": 8, "shR": 0 } }
+    ],
+    "Muscle Flex": [
+      { "pose": { "lean": 0, "uaL": -110, "faL": 175, "uaR": 110, "faR": -175, "thL": -4, "shL": 0, "thR": 4, "shR": 0 } },
+      { "pose": { "lean": 0, "uaL": -35, "faL": 50, "uaR": 35, "faR": -50, "thL": -6, "shL": 0, "thR": 6, "shR": 0 } }
+    ],
+    "Punch Out": [
+      { "pose": { "lean": -4, "uaL": -95, "faL": -95, "uaR": 130, "faR": -80, "thL": -8, "shL": 0, "thR": 8, "shR": 0 } }
+    ],
+    "Preacher": [
+      { "pose": { "lean": 0, "uaL": 25, "faL": 150, "uaR": -25, "faR": -150, "thL": -10, "shL": 6, "thR": 10, "shR": -6 },
+        "fx": [{ "type": "arc" }] }
+    ],
+    "Hip Swing": [
+      { "pose": { "lean": -5, "uaL": -140, "faL": 150, "uaR": 15, "faR": 10, "thL": -70, "shL": 10, "thR": 5, "shR": 0 } }
+    ],
+    "Cossack Hop": [
+      { "pose": { "lean": 0, "uaL": 25, "faL": 150, "uaR": -25, "faR": -150, "thL": -10, "shL": 6, "thR": 10, "shR": -6 },
+        "fx": [{ "type": "arc" }] }
+    ],
+    "Point Up": [
+      { "pose": { "lean": -5, "uaL": -140, "faL": 150, "uaR": 15, "faR": 10, "thL": -70, "shL": 10, "thR": 5, "shR": 0 } }
+    ],
+    "Ra Ra Chorus": [
+      { "pose": { "lean": -10, "uaL": -120, "faL": 120, "uaR": 120, "faR": -120, "thL": -25, "shL": -20, "thR": 25, "shR": 20 } },
+      { "pose": { "lean": 8, "uaL": -150, "faL": 170, "uaR": 30, "faR": 20, "thL": -15, "shL": -10, "thR": 20, "shR": 15 },
+        "fx": [{ "type": "shake", "at": "head" }, { "type": "shake", "at": "hipR" }] }
+    ]
+  }
+}

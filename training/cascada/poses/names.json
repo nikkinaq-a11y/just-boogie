@@ -1,0 +1,47 @@
+{
+ "_about": "Move names (in order) -> screenshot numbers they cover, or {\"from\": t} for a move that runs from t (routine seconds) to the end. Used by tools/make_pose_moves.py.",
+ "Toe Raise": [
+  1,
+  2
+ ],
+ "Sway": [
+  3
+ ],
+ "Reach": [
+  4
+ ],
+ "Windmill": [
+  5,
+  6,
+  7
+ ],
+ "Hi to the Crowd": [
+  8,
+  9,
+  10
+ ],
+ "Shoulder Taps": [
+  11
+ ],
+ "X Swoop": [
+  12,
+  13
+ ],
+ "Flying Limbs": [
+  14
+ ],
+ "Upupdowndowns": [
+  15,
+  16,
+  17
+ ],
+ "Cross Punches": [
+  18
+ ],
+ "Rock Guitar": [
+  19
+ ],
+ "Dance Like Nobody's Watching": {
+  "from": 112.62
+ }
+}

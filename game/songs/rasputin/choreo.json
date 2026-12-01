@@ -1,0 +1,66 @@
+{
+ "start": 20.23,
+ "end": 98.53,
+ "moves": [
+  {
+   "name": "Hand on Heart",
+   "start": 20.23,
+   "end": 31.28
+  },
+  {
+   "name": "Wave High",
+   "start": 31.3,
+   "end": 46.62
+  },
+  {
+   "name": "Kick and Crouch",
+   "start": 46.6,
+   "end": 54.77
+  },
+  {
+   "name": "Arms Wide Squat",
+   "start": 54.77,
+   "end": 61.9
+  },
+  {
+   "name": "Low Arm Swing",
+   "start": 61.9,
+   "end": 69.73
+  },
+  {
+   "name": "Hands Up",
+   "start": 69.73,
+   "end": 73.88
+  },
+  {
+   "name": "Punch Lean",
+   "start": 73.9,
+   "end": 77.47
+  },
+  {
+   "name": "Muscle Flex",
+   "start": 77.47,
+   "end": 81.27
+  },
+  {
+   "name": "Punch Out",
+   "start": 81.27,
+   "end": 85.05
+  },
+  {
+   "name": "Preacher",
+   "start": 85.03,
+   "end": 88.83
+  },
+  {
+   "name": "Hip Swing",
+   "start": 88.83,
+   "end": 92.75
+  },
+  {
+   "name": "Cossack Hop",
+   "start": 92.77,
+   "end": 98.53
+  }
+ ]
+}

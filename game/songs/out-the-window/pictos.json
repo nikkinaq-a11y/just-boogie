@@ -1,0 +1,281 @@
+{
+ "_about": [
+  "Made by tools/make_pose_moves.py from the key-pose screenshots (training/out-the-window/poses).",
+  "Same format as songs/rasputin/pictos.json: angles in degrees, 0 = down, 90 = screen-right, 180 = up;",
+  "L / R = limb on the screen's left / right.",
+  "mirror: false = each move always shows its own figure as posed (repeats look the same)."
+ ],
+ "mirror": false,
+ "moves": {
+  "Ukulele": [
+   {
+    "pose": {
+     "lean": 4,
+     "uaL": -17,
+     "faL": 63,
+     "uaR": 10,
+     "faR": 121,
+     "thL": 1,
+     "shL": 4,
+     "thR": 0,
+     "shR": 0
+    },
+    "shot": 1
+   }
+  ],
+  "Really Go Crazy!": [
+   {
+    "pose": {
+     "lean": 11,
+     "uaL": -18,
+     "faL": -21,
+     "uaR": 153,
+     "faR": -161,
+     "thL": 3,
+     "shL": -5,
+     "thR": -3,
+     "shR": -5
+    },
+    "shot": 2
+   }
+  ],
+  "Movin' and Groovin'": [
+   {
+    "pose": {
+     "lean": -13,
+     "uaL": -19,
+     "faL": 133,
+     "uaR": 44,
+     "faR": -5,
+     "thL": 1,
+     "shL": -7,
+     "thR": -7,
+     "shR": 4
+    },
+    "shot": 3
+   }
+  ],
+  "Oogie Woogie": [
+   {
+    "pose": {
+     "lean": 8,
+     "uaL": -159,
+     "faL": -155,
+     "uaR": 177,
+     "faR": -173,
+     "thL": 2,
+     "shL": 2,
+     "thR": -5,
+     "shR": 18
+    },
+    "shot": 4
+   },
+   {
+    "pose": {
+     "lean": -3,
+     "uaL": -7,
+     "faL": 6,
+     "uaR": 14,
+     "faR": 26,
+     "thL": 12,
+     "shL": -11,
+     "thR": 1,
+     "shR": -1
+    },
+    "shot": 5
+   }
+  ],
+  "Jive": [
+   {
+    "pose": {
+     "lean": -2,
+     "uaL": 31,
+     "faL": 125,
+     "uaR": 48,
+     "faR": 152,
+     "thL": 13,
+     "shL": -22,
+     "thR": 6,
+     "shR": -9
+    },
+    "shot": 6
+   }
+  ],
+  "Circle Pumps": [
+   {
+    "pose": {
+     "lean": 3,
+     "uaL": -27,
+     "faL": -17,
+     "uaR": 42,
+     "faR": -68,
+     "thL": -12,
+     "shL": -3,
+     "thR": -8,
+     "shR": 0
+    },
+    "shot": 7
+   }
+  ],
+  "Reach Hops": [
+   {
+    "pose": {
+     "lean": 6,
+     "uaL": -25,
+     "faL": -16,
+     "uaR": 8,
+     "faR": -84,
+     "thL": -6,
+     "shL": -3,
+     "thR": -4,
+     "shR": -2
+    },
+    "shot": 8
+   }
+  ],
+  "Baby Hops": [
+   {
+    "pose": {
+     "lean": -5,
+     "uaL": -21,
+     "faL": 17,
+     "uaR": 15,
+     "faR": -3,
+     "thL": 4,
+     "shL": -6,
+     "thR": 3,
+     "shR": 0
+    },
+    "shot": 9
+   }
+  ],
+  "Raise Jacks": [
+   {
+    "pose": {
+     "lean": -5,
+     "uaL": 154,
+     "faL": 149,
+     "uaR": 147,
+     "faR": 148,
+     "thL": 1,
+     "shL": -18,
+     "thR": 9,
+     "shR": 6
+    },
+    "shot": 10
+   }
+  ],
+  "Circle Jacks": [
+   {
+    "pose": {
+     "lean": 9,
+     "uaL": -44,
+     "faL": -48,
+     "uaR": 45,
+     "faR": 51,
+     "thL": -20,
+     "shL": -8,
+     "thR": 0,
+     "shR": 5
+    },
+    "shot": 11
+   }
+  ],
+  "Boogies": [
+   {
+    "pose": {
+     "lean": -5,
+     "uaL": -3,
+     "faL": 82,
+     "uaR": 40,
+     "faR": 58,
+     "thL": 0,
+     "shL": 9,
+     "thR": -3,
+     "shR": 19
+    },
+    "shot": 12
+   }
+  ],
+  "Step Ups": [
+   {
+    "pose": {
+     "lean": 5,
+     "uaL": -25,
+     "faL": 12,
+     "uaR": 38,
+     "faR": -39,
+     "thL": -49,
+     "shL": 24,
+     "thR": -6,
+     "shR": 5
+    },
+    "shot": 13
+   }
+  ],
+  "Punch Skips": [
+   {
+    "pose": {
+     "lean": 6,
+     "uaL": -50,
+     "faL": -106,
+     "uaR": 3,
+     "faR": -73,
+     "thL": -7,
+     "shL": -5,
+     "thR": -6,
+     "shR": 0
+    },
+    "shot": 14
+   }
+  ],
+  "Go Wild": [
+   {
+    "pose": {
+     "lean": 4,
+     "uaL": -176,
+     "faL": 140,
+     "uaR": 143,
+     "faR": 146,
+     "thL": 1,
+     "shL": 1,
+     "thR": -2,
+     "shR": 6
+    },
+    "shot": 15
+   }
+  ],
+  "Fiddle": [
+   {
+    "pose": {
+     "lean": 10,
+     "uaL": -35,
+     "faL": -8,
+     "uaR": 15,
+     "faR": 138,
+     "thL": 5,
+     "shL": -11,
+     "thR": 5,
+     "shR": -3
+    },
+    "shot": 16
+   }
+  ],
+  "Excited Ukulele": [
+   {
+    "pose": {
+     "lean": 4,
+     "uaL": -17,
+     "faL": 63,
+     "uaR": 10,
+     "faR": 121,
+     "thL": 1,
+     "shL": 4,
+     "thR": 0,
+     "shR": 0
+    },
+    "shot": 1
+   }
+  ]
+ }
+}

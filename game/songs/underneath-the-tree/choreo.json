@@ -1,0 +1,141 @@
+{
+ "start": 19.29,
+ "end": 103.0,
+ "moves": [
+  {
+   "name": "Intro Bops",
+   "start": 19.29,
+   "end": 20.79
+  },
+  {
+   "name": "Pump Skips",
+   "start": 20.79,
+   "end": 23.04
+  },
+  {
+   "name": "Snow Shimmy",
+   "start": 23.04,
+   "end": 24.54
+  },
+  {
+   "name": "See My Breath",
+   "start": 24.54,
+   "end": 26.04
+  },
+  {
+   "name": "No Nos",
+   "start": 26.04,
+   "end": 32.04
+  },
+  {
+   "name": "Give the Presents",
+   "start": 32.04,
+   "end": 35.79
+  },
+  {
+   "name": "No Nos",
+   "start": 35.79,
+   "end": 36.54
+  },
+  {
+   "name": "Brrrr",
+   "start": 36.54,
+   "end": 38.79
+  },
+  {
+   "name": "Step Pumps",
+   "start": 38.79,
+   "end": 44.79
+  },
+  {
+   "name": "Shake Downs",
+   "start": 44.79,
+   "end": 50.04
+  },
+  {
+   "name": "Boop",
+   "start": 50.04,
+   "end": 51.54
+  },
+  {
+   "name": "Step Pumps",
+   "start": 51.54,
+   "end": 52.29
+  },
+  {
+   "name": "Square Steps",
+   "start": 52.29,
+   "end": 54.54
+  },
+  {
+   "name": "Step Pumps",
+   "start": 54.54,
+   "end": 55.29
+  },
+  {
+   "name": "See My Breath",
+   "start": 55.29,
+   "end": 56.04
+  },
+  {
+   "name": "Double Point",
+   "start": 56.04,
+   "end": 58.29
+  },
+  {
+   "name": "Brrrr",
+   "start": 58.29,
+   "end": 67.3
+  },
+  {
+   "name": "Swingin'",
+   "start": 67.3,
+   "end": 71.05
+  },
+  {
+   "name": "Snow Shimmy",
+   "start": 71.05,
+   "end": 71.8
+  },
+  {
+   "name": "Step Slides",
+   "start": 71.8,
+   "end": 73.3
+  },
+  {
+   "name": "Double Point",
+   "start": 73.3,
+   "end": 77.05
+  },
+  {
+   "name": "Snow Shimmy",
+   "start": 77.05,
+   "end": 77.8
+  },
+  {
+   "name": "Punch Skips",
+   "start": 77.8,
+   "end": 80.05
+  },
+  {
+   "name": "Snow Shimmy",
+   "start": 80.05,
+   "end": 81.55
+  },
+  {
+   "name": "Square Steps",
+   "start": 81.55,
+   "end": 86.05
+  },
+  {
+   "name": "Brrrr",
+   "start": 86.05,
+   "end": 101.8
+  },
+  {
+   "name": "Give the Presents",
+   "start": 101.8,
+   "end": 103.0
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "_about": [
+  "Made by tools/make_pose_moves.py from the key-pose screenshots (training/cascada/poses).",
+  "Same format as songs/rasputin/pictos.json: angles in degrees, 0 = down, 90 = screen-right, 180 = up;",
+  "L / R = limb on the screen's left / right.",
+  "mirror: false = each move always shows its own figure as posed (repeats look the same)."
+ ],
+ "mirror": false,
+ "moves": {
+  "Toe Raise": [
+   {
+    "pose": {
+     "lean": -2,
+     "uaL": -14,
+     "faL": -96,
+     "uaR": 19,
+     "faR": 99,
+     "thL": -6,
+     "shL": -15,
+     "thR": 12,
+     "shR": -2
+    },
+    "shot": 1
+   },
+   {
+    "pose": {
+     "lean": 2,
+     "uaL": -27,
+     "faL": -77,
+     "uaR": 29,
+     "faR": 58,
+     "thL": -12,
+     "shL": -11,
+     "thR": 2,
+     "shR": 5
+    },
+    "shot": 2
+   }
+  ],
+  "Sway": [
+   {
+    "pose": {
+     "lean": 6,
+     "uaL": 176,
+     "faL": 110,
+     "uaR": 129,
+     "faR": 136,
+     "thL": -22,
+     "shL": -19,
+     "thR": 10,
+     "shR": 12
+    },
+    "shot": 3
+   }
+  ],
+  "Reach": [
+   {
+    "pose": {
+     "lean": 6,
+     "uaL": -130,
+     "faL": -140,
+     "uaR": -115,
+     "faR": -135,
+     "thL": 6,
+     "shL": 4,
+     "thR": -8,
+     "shR": -4
+    },
+    "shot": 4
+   }
+  ],
+  "Windmill": [
+   {
+    "pose": {
+     "lean": -5,
+     "uaL": -150,
+     "faL": 95,
+     "uaR": 55,
+     "faR": 80,
+     "thL": 8,
+     "shL": -8,
+     "thR": -4,
+     "shR": 2
+    },
+    "shot": 5
+   },
+   {
+    "pose": {
+     "lean": 4,
+     "uaL": -59,
+     "faL": -64,
+     "uaR": -68,
+     "faR": -73,
+     "thL": -13,
+     "shL": 28,
+     "thR": -10,
+     "shR": 15
+    },
+    "shot": 6
+   },
+   {
+    "pose": {
+     "lean": 6,
+     "uaL": -55,
+     "faL": -75,
+     "uaR": 150,
+     "faR": -80,
+     "thL": 6,
+     "shL": 0,
+     "thR": -6,
+     "shR": 6
+    },
+    "shot": 7
+   }
+  ],
+  "Hi to the Crowd": [
+   {
+    "pose": {
+     "lean": 1,
+     "uaL": 88,
+     "faL": 101,
+     "uaR": 75,
+     "faR": 108,
+     "thL": 32,
+     "shL": -52,
+     "thR": 6,
+     "shR": -14
+    },
+    "shot": 8
+   },
+   {
+    "pose": {
+     "lean": -9,
+     "uaL": -105,
+     "faL": 119,
+     "uaR": 105,
+     "faR": 110,
+     "thL": -9,
+     "shL": 17,
+     "thR": -14,
+     "shR": 0
+    },
+    "shot": 9
+   },
+   {
+    "pose": {
+     "lean": 9,
+     "uaL": -109,
+     "faL": -120,
+     "uaR": 112,
+     "faR": -102,
+     "thL": 10,
+     "shL": -4,
+     "thR": -1,
+     "shR": -8
+    },
+    "shot": 10
+   }
+  ],
+  "Shoulder Taps": [
+   {
+    "pose": {
+     "lean": 7,
+     "uaL": -54,
+     "faL": 173,
+     "uaR": 48,
+     "faR": 174,
+     "thL": -7,
+     "shL": -20,
+     "thR": 28,
+     "shR": -27
+    },
+    "shot": 11
+   }
+  ],
+  "X Swoop": [
+   {
+    "pose": {
+     "lean": -17,
+     "uaL": 30,
+     "faL": 124,
+     "uaR": 26,
+     "faR": 162,
+     "thL": 2,
+     "shL": -26,
+     "thR": 25,
+     "shR": 18
+    },
+    "shot": 12
+   },
+   {
+    "pose": {
+     "lean": 23,
+     "uaL": -95,
+     "faL": -18,
+     "uaR": 62,
+     "faR": 67,
+     "thL": -8,
+     "shL": -7,
+     "thR": 8,
+     "shR": -4
+    },
+    "shot": 13
+   }
+  ],
+  "Flying Limbs": [
+   {
+    "pose": {
+     "lean": -2,
+     "uaL": -117,
+     "faL": 164,
+     "uaR": 72,
+     "faR": 165,
+     "thL": -6,
+     "shL": 16,
+     "thR": 1,
+     "shR": 10
+    },
+    "shot": 14
+   }
+  ],
+  "Upupdowndowns": [
+   {
+    "pose": {
+     "lean": -17,
+     "uaL": 149,
+     "faL": 175,
+     "uaR": 16,
+     "faR": 166,
+     "thL": 3,
+     "shL": -18,
+     "thR": 20,
+     "shR": 15
+    },
+    "shot": 15
+   },
+   {
+    "pose": {
+     "lean": 0,
+     "uaL": -103,
+     "faL": 149,
+     "uaR": 77,
+     "faR": 165,
+     "thL": -13,
+     "shL": 23,
+     "thR": 1,
+     "shR": 15
+    },
+    "shot": 16
+   },
+   {
+    "pose": {
+     "lean": -6,
+     "uaL": -2,
+     "faL": -3,
+     "uaR": 12,
+     "faR": 14,
+     "thL": -18,
+     "shL": 20,
+     "thR": -5,
+     "shR": 16
+    },
+    "shot": 17
+   }
+  ],
+  "Cross Punches": [
+   {
+    "pose": {
+     "lean": -4,
+     "uaL": -42,
+     "faL": -35,
+     "uaR": 89,
+     "faR": -120,
+     "thL": -18,
+     "shL": -13,
+     "thR": 12,
+     "shR": 10
+    },
+    "shot": 18
+   }
+  ],
+  "Rock Guitar": [
+   {
+    "pose": {
+     "lean": 0,
+     "uaL": -8,
+     "faL": -2,
+     "uaR": 158,
+     "faR": -152,
+     "thL": 4,
+     "shL": 3,
+     "thR": 1,
+     "shR": 9
+    },
+    "shot": 19
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Same tfjs version as the game, and PoseNet with Teachable Machine's pose settings -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/posenet@2.2.1/dist/posenet.min.js"></script>
+<script>
+  let net;
+  async function init() {
+    net = await posenet.load({
+      architecture: "MobileNetV1", outputStride: 16, inputResolution: 257, multiplier: 0.75,
+    });
+    return true;
+  }
+  function loadImg(src) {
+    return new Promise((ok, bad) => {
+      const im = new Image();
+      im.onload = () => ok(im);
+      im.onerror = bad;
+      im.src = src;
+    });
+  }
+  async function run(paths) {
+    const out = [];
+    for (const p of paths) {
+      const im = await loadImg("/img/" + encodeURIComponent(p).replace(/%2F/g, "/"));
+      const pose = await net.estimateSinglePose(im, { flipHorizontal: false });
+      out.push({ path: p, score: pose.score, kp: pose.keypoints.map(k => [k.part, +k.score.toFixed(3), Math.round(k.position.x), Math.round(k.position.y)]) });
+    }
+    return out;
+  }
+</script>

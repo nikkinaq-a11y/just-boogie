@@ -1,0 +1,279 @@
+{
+ "_about": [
+  "Made by tools/make_pose_moves.py from the key-pose screenshots (training/underneath-the-tree/poses).",
+  "Same format as songs/rasputin/pictos.json: angles in degrees, 0 = down, 90 = screen-right, 180 = up;",
+  "L / R = limb on the screen's left / right.",
+  "mirror: false = each move always shows its own figure as posed (repeats look the same)."
+ ],
+ "mirror": false,
+ "moves": {
+  "Intro Bops": [
+   {
+    "pose": {
+     "lean": 1,
+     "uaL": -7,
+     "faL": 1,
+     "uaR": 1,
+     "faR": -4,
+     "thL": 3,
+     "shL": 0,
+     "thR": 7,
+     "shR": -5
+    },
+    "shot": 1
+   }
+  ],
+  "Pump Skips": [
+   {
+    "pose": {
+     "lean": -6,
+     "uaL": 35,
+     "faL": 107,
+     "uaR": 67,
+     "faR": 100,
+     "thL": 12,
+     "shL": -7,
+     "thR": 20,
+     "shR": 15
+    },
+    "shot": 2
+   }
+  ],
+  "Snow Shimmy": [
+   {
+    "pose": {
+     "lean": 2,
+     "uaL": -71,
+     "faL": 168,
+     "uaR": 89,
+     "faR": -149,
+     "thL": 8,
+     "shL": -9,
+     "thR": 11,
+     "shR": -18
+    },
+    "shot": 3
+   }
+  ],
+  "See My Breath": [
+   {
+    "pose": {
+     "lean": 2,
+     "uaL": -126,
+     "faL": 164,
+     "uaR": 14,
+     "faR": -42,
+     "thL": 7,
+     "shL": 1,
+     "thR": 0,
+     "shR": -3
+    },
+    "shot": 4
+   },
+   {
+    "pose": {
+     "lean": 3,
+     "uaL": -147,
+     "faL": -174,
+     "uaR": 7,
+     "faR": -12,
+     "thL": 1,
+     "shL": 2,
+     "thR": 3,
+     "shR": 6
+    },
+    "shot": 13
+   }
+  ],
+  "No Nos": [
+   {
+    "pose": {
+     "lean": 1,
+     "uaL": -36,
+     "faL": 175,
+     "uaR": 14,
+     "faR": -32,
+     "thL": 4,
+     "shL": -17,
+     "thR": 20,
+     "shR": -15
+    },
+    "shot": 5
+   }
+  ],
+  "Give the Presents": [
+   {
+    "pose": {
+     "lean": 6,
+     "uaL": 6,
+     "faL": 51,
+     "uaR": 21,
+     "faR": 43,
+     "thL": -6,
+     "shL": -18,
+     "thR": 14,
+     "shR": 3
+    },
+    "shot": 6
+   }
+  ],
+  "Brrrr": [
+   {
+    "pose": {
+     "lean": 0,
+     "uaL": 12,
+     "faL": 132,
+     "uaR": -1,
+     "faR": -161,
+     "thL": 2,
+     "shL": 11,
+     "thR": 0,
+     "shR": 12
+    },
+    "shot": 7
+   }
+  ],
+  "Step Pumps": [
+   {
+    "pose": {
+     "lean": -1,
+     "uaL": -13,
+     "faL": 23,
+     "uaR": 0,
+     "faR": -2,
+     "thL": 3,
+     "shL": -4,
+     "thR": 15,
+     "shR": 2
+    },
+    "shot": 8
+   }
+  ],
+  "Shake Downs": [
+   {
+    "pose": {
+     "lean": -4,
+     "uaL": -7,
+     "faL": -39,
+     "uaR": 25,
+     "faR": 26,
+     "thL": -13,
+     "shL": 28,
+     "thR": -15,
+     "shR": 30
+    },
+    "shot": 9
+   },
+   {
+    "pose": {
+     "lean": 0,
+     "uaL": -65,
+     "faL": -165,
+     "uaR": 75,
+     "faR": 95,
+     "thL": -65,
+     "shL": 15,
+     "thR": 65,
+     "shR": -15
+    },
+    "shot": 10
+   }
+  ],
+  "Boop": [
+   {
+    "pose": {
+     "lean": 0,
+     "uaL": -64,
+     "faL": 147,
+     "uaR": 57,
+     "faR": -150,
+     "thL": 5,
+     "shL": -3,
+     "thR": -2,
+     "shR": -2
+    },
+    "shot": 11
+   }
+  ],
+  "Square Steps": [
+   {
+    "pose": {
+     "lean": -1,
+     "uaL": -21,
+     "faL": 142,
+     "uaR": 23,
+     "faR": 115,
+     "thL": -2,
+     "shL": -13,
+     "thR": 9,
+     "shR": 12
+    },
+    "shot": 12
+   }
+  ],
+  "Step Slides": [
+   {
+    "pose": {
+     "lean": -4,
+     "uaL": 0,
+     "faL": -102,
+     "uaR": -3,
+     "faR": -115,
+     "thL": -24,
+     "shL": 21,
+     "thR": 13,
+     "shR": 20
+    },
+    "shot": 14
+   }
+  ],
+  "Swingin'": [
+   {
+    "pose": {
+     "lean": -9,
+     "uaL": 5,
+     "faL": -6,
+     "uaR": 35,
+     "faR": 151,
+     "thL": 11,
+     "shL": 14,
+     "thR": 6,
+     "shR": 13
+    },
+    "shot": 15
+   }
+  ],
+  "Double Point": [
+   {
+    "pose": {
+     "lean": 1,
+     "uaL": -85,
+     "faL": 179,
+     "uaR": 110,
+     "faR": 169,
+     "thL": 6,
+     "shL": 1,
+     "thR": 2,
+     "shR": 3
+    },
+    "shot": 16
+   }
+  ],
+  "Punch Skips": [
+   {
+    "pose": {
+     "lean": 6,
+     "uaL": -38,
+     "faL": -105,
+     "uaR": -29,
+     "faR": -91,
+     "thL": -13,
+     "shL": -11,
+     "thR": -5,
+     "shR": 5
+    },
+    "shot": 17
+   }
+  ]
+ }
+}

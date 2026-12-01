@@ -1,0 +1,6 @@
+{
+ "_about": "Hand-posed figures that replace the skeleton-derived ones (tools/make_pose_moves.py). Same angle format as pictos.json.",
+ "Pose 4": { "lean": 6, "uaL": -130, "faL": -140, "uaR": -115, "faR": -135, "thL": 6, "shL": 4, "thR": -8, "shR": -4 },
+ "Pose 5": { "lean": -5, "uaL": -150, "faL": 95, "uaR": 55, "faR": 80, "thL": 8, "shL": -8, "thR": -4, "shR": 2 },
+ "Pose 7": { "lean": 6, "uaL": -55, "faL": -75, "uaR": 150, "faR": -80, "thL": 6, "shL": 0, "thR": -6, "shR": 6 }
+}
